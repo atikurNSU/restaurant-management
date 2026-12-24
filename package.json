@@ -1,0 +1,14 @@
+{
+  "name": "restaurant-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Take table orders, send them to the kitchen, bill with VAT and track sales.",
+  "author": "atikurNSU",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}
