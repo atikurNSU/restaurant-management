@@ -48,3 +48,7 @@ The page sends its data to `/api/state` after each change, and the server saves 
 Owner: [atikurNSU](https://github.com/atikurNSU)
 
 The restaurant and prices are made up. The menu itself is in `restaurant.js`, not in the database.
+
+## License
+
+[MIT](LICENSE)

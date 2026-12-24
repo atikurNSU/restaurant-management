@@ -4,6 +4,7 @@
   "private": true,
   "description": "Take table orders, send them to the kitchen, bill with VAT and track sales.",
   "author": "atikurNSU",
+  "license": "MIT",
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "test": "node --disable-warning=ExperimentalWarning --test"
